@@ -10,6 +10,17 @@ npm run dev        # 开发，默认 http://localhost:5173
 npm run build      # 生产构建，输出到 dist/（静态托管即可）
 ```
 
+## 部署到 GitHub Pages
+
+构建产物已提交在 `dist/`（Vite 使用相对路径 `base: './'`，可直接静态托管）。
+
+在 GitHub 仓库页面：**Settings → Pages → Build and deployment**，
+Source 选 `Deploy from a branch`，Branch 选 `main`、目录选 `/dist`，保存即可。
+
+访问地址：`https://zoujinglong666.github.io/qiqi_financial_toolkit/`
+
+若改用 GitHub Actions 自动构建，可删除已提交的 `dist/`，配置 `actions/deploy-pages` 工作流。
+
 ## 使用
 
 1. 打开页面，拖入或选择工作簿（需含「应收明细表 / 开票收入 / 应付明细表 / 开票成本」四张源表）。
