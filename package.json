@@ -1,0 +1,22 @@
+{
+  "name": "accrual-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "计提收入+成本 · 上传即生成的纯前端财务助手",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.3",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vue-tsc": "^2.2.8"
+  }
+}
