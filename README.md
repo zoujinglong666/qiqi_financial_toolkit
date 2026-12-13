@@ -10,16 +10,15 @@ npm run dev        # 开发，默认 http://localhost:5173
 npm run build      # 生产构建，输出到 dist/（静态托管即可）
 ```
 
-## 部署到 GitHub Pages
+## 部署到 GitHub Pages（自动）
 
-构建产物已提交在 `dist/`（Vite 使用相对路径 `base: './'`，可直接静态托管）。
+已配置 `.github/workflows/deploy.yml`：每次 push 到 `main` 会自动 `npm ci` → `npm run build` → 发布到 Pages，无需手动同步构建产物。
 
-在 GitHub 仓库页面：**Settings → Pages → Build and deployment**，
-Source 选 `Deploy from a branch`，Branch 选 `main`、目录选 `/dist`，保存即可。
+**首次切换**（一次性）：仓库 **Settings → Pages → Build and deployment → Source**，选 **GitHub Actions**。之后即可自动部署。
 
 访问地址：`https://zoujinglong666.github.io/qiqi_financial_toolkit/`
 
-若改用 GitHub Actions 自动构建，可删除已提交的 `dist/`，配置 `actions/deploy-pages` 工作流。
+以前用 `gh-pages` 分支手动部署的方式可弃用（分支保留无影响）。Vite 使用相对路径 `base: './'`，静态托管开箱即用。
 
 ## 使用
 
